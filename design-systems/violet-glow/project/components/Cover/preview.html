@@ -1,0 +1,50 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Violet Glow</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Inter:wght@400&display=swap">
+<style>
+  html,body{margin:0;height:100%}
+  body{background:var(--bg,#1C0C52);overflow:hidden;font-family:var(--font-sans,Inter,Arial,sans-serif)}
+  .cover{position:relative;height:288px;overflow:hidden}
+  .art{position:absolute;top:0;left:480px;width:480px;height:288px;overflow:hidden}
+  .art svg{display:block}
+  .deep{fill:var(--bg-deep,#0D0628)} .surf{fill:var(--surface,#2A1470)} .vio{fill:var(--violet,#7B3CFF)}
+  .lil{fill:var(--lilac,#C9B6FF)} .pl{fill:var(--pill,#5B2BE0)} .edge{fill:var(--pill-line,#9B7BFF)}
+  .blk{rx:var(--radius-md,28px)}
+  .words{position:absolute;left:40px;bottom:36px;max-width:440px}
+  .name{margin:0;font-family:var(--font-display,Montserrat,Arial,sans-serif);font-weight:800;font-size:84px;line-height:.95;letter-spacing:-.02em;color:var(--ink,#F4F0FF)}
+  .tag{margin:12px 0 0 2px;font-size:14px;line-height:20px;color:var(--ink-muted,#B9AEDD)}
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      violet 152×320 slab bleeding top and bottom · surface 136×200 · bg-deep 168×288 bleeding right · pill 96×48 pill — ≈40% of 960×288
+  arrangement one tall violet slab with satellites, steps of 32, gutters 16
+  pattern     discs, from the motif "скляні диски": five lilac/pill-line ellipses (rx = radius-pill → full ellipse) tilted across the slab, like the cover slide's floating discs
+  scales      gutters space-gap/2; card corners radius-md; pill rx = half its 48 height
+-->
+<rect class="vio blk" x="16" y="-32" width="152" height="352" rx="28"/>
+<rect class="surf blk" x="184" y="56" width="136" height="200" rx="28"/>
+<rect class="deep" x="336" y="0" width="144" height="288"/>
+<rect class="pl" x="200" y="16" width="96" height="24" rx="12"/>
+<g transform="rotate(-24 240 150)">
+<ellipse class="edge" cx="150" cy="118" rx="88" ry="26"/><ellipse class="lil" cx="150" cy="110" rx="88" ry="26"/>
+<ellipse class="edge" cx="300" cy="190" rx="70" ry="22"/><ellipse class="lil" cx="300" cy="183" rx="70" ry="22"/>
+<ellipse class="edge" cx="400" cy="96" rx="52" ry="17"/><ellipse class="lil" cx="400" cy="90" rx="52" ry="17"/>
+<ellipse class="edge" cx="110" cy="236" rx="44" ry="15"/><ellipse class="lil" cx="110" cy="231" rx="44" ry="15"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Violet<br>Glow</h1>
+<p class="tag">Темно-фіолетовий, скляні диски, світні хвилі.</p>
+</div>
+</div>
+</body>
+</html>

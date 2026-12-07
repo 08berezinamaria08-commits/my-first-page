@@ -1,0 +1,126 @@
+<!-- @dsCard group="Slides" height=620 -->
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Violet Glow — зразки слайдів</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;600&display=swap">
+<style>
+  html,body{margin:0;background:#0D0628}
+  .wall{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+  .frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px}
+  .frame>section{position:absolute;left:0;top:0;transform-origin:0 0}
+
+  /* ===== deck.css — Violet Glow ===== */
+  section{width:1920px;height:1080px;box-sizing:border-box;padding:128px;overflow:hidden;
+    background:linear-gradient(135deg,#1C0C52 0%,#0D0628 100%);color:#F4F0FF;
+    font-family:'Inter',Arial,sans-serif;font-size:28px;line-height:1.45}
+  section.vg-light{background:#F4F1FF;color:#1C0C52}
+  .vg-bg{position:absolute;left:0;top:0;width:1920px;height:1080px}
+  .vg-meta{position:absolute;left:128px;top:64px;width:1664px;display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B9AEDD}
+  .vg-tabs{display:flex;gap:40px}
+  .vg-tab-on{color:#F4F0FF}
+  .vg-pill{display:inline-block;align-self:flex-start;margin:0;padding:12px 36px;border-radius:999px;background:#5B2BE0;border:2px solid #9B7BFF;color:#F4F0FF;font-size:32px;font-weight:600}
+  .vg-chapter{display:inline-block;align-self:flex-start;margin:0;padding:6px 22px;border-radius:999px;background:#7B3CFF;color:#F4F0FF;font-size:24px;font-weight:600}
+  .vg-h1{margin:0;font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:184px;line-height:.98;letter-spacing:-.02em;color:#F4F0FF}
+  .vg-h1 .vg-lilac{color:#C9B6FF}
+  .vg-h2{margin:0;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:64px;line-height:1.1;letter-spacing:-.01em;color:#F4F0FF}
+  .vg-h3{margin:0;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:36px;line-height:1.2;color:#F4F0FF}
+  .vg-body{margin:0;font-size:28px;line-height:1.45;color:#B9AEDD}
+  .vg-small{margin:0;font-size:24px;line-height:1.4;color:#B9AEDD}
+  .vg-card{background:#2A1470;border:2px solid #4A2BA8;border-radius:28px;padding:40px;box-shadow:0 24px 64px rgba(8,3,30,.55);display:flex;flex-direction:column;gap:16px}
+  .vg-stat{margin:0;font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:112px;line-height:1;color:#C9B6FF}
+  .vg-stat-unit{margin:0;font-size:28px;font-weight:600;color:#F4F0FF}
+  .vg-table{width:100%;font-size:30px;color:#1C0C52;border-collapse:collapse;background:#FFFFFF;box-shadow:0 24px 64px rgba(28,12,82,.18)}
+  .vg-table th,.vg-table td{padding:26px 32px;text-align:left}
+  .vg-table-head{background:#7B3CFF;color:#F4F0FF}
+  .vg-table-band{background:#E9E2FF}
+</style>
+</head>
+<body>
+<div class="wall">
+
+<!-- 1. Обкладинка -->
+<div class="frame"><section class="vg-cover" style="display:flex;flex-direction:column;justify-content:center;gap:40px">
+  <svg class="vg-bg" viewBox="0 0 1920 1080" width="1920" height="1080" aria-label="">
+    <defs>
+      <radialGradient id="vgGlow" cx="70%" cy="35%" r="55%"><stop offset="0" stop-color="#7B3CFF" stop-opacity=".55"/><stop offset="1" stop-color="#7B3CFF" stop-opacity="0"/></radialGradient>
+      <linearGradient id="vgDisc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4DCFF"/><stop offset=".45" stop-color="#9B7BFF"/><stop offset="1" stop-color="#4B1FC9"/></linearGradient>
+      <linearGradient id="vgDiscSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A3BF0"/><stop offset="1" stop-color="#2A0F8A"/></linearGradient>
+      <linearGradient id="vgGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#B69CFF" stop-opacity=".12"/></linearGradient>
+      <linearGradient id="vgWave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7B3CFF" stop-opacity="0"/><stop offset=".5" stop-color="#C9B6FF" stop-opacity=".9"/><stop offset="1" stop-color="#7B3CFF" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#vgGlow)"/>
+    <g fill="none" stroke="url(#vgWave)" stroke-width="2">
+      <path d="M0 860 C 420 700, 760 980, 1180 820 S 1700 700, 1920 760"/>
+      <path d="M0 880 C 430 730, 770 1000, 1190 845 S 1710 730, 1920 790" opacity=".7"/>
+      <path d="M0 900 C 440 760, 780 1020, 1200 870 S 1720 760, 1920 820" opacity=".5"/>
+      <path d="M0 925 C 450 790, 790 1040, 1210 895 S 1730 790, 1920 850" opacity=".35"/>
+      <path d="M0 950 C 460 820, 800 1060, 1220 920 S 1740 820, 1920 880" opacity=".2"/>
+    </g>
+    <!-- скляні диски -->
+    <g transform="translate(1460 300) rotate(-28)"><ellipse cx="0" cy="22" rx="230" ry="70" fill="url(#vgDiscSide)"/><ellipse cx="0" cy="0" rx="230" ry="70" fill="url(#vgDisc)"/><ellipse cx="-40" cy="-18" rx="120" ry="22" fill="#FFFFFF" opacity=".35"/></g>
+    <g transform="translate(1290 640) rotate(-12)"><ellipse cx="0" cy="26" rx="190" ry="78" fill="url(#vgDiscSide)"/><ellipse cx="0" cy="0" rx="190" ry="78" fill="url(#vgDisc)"/><ellipse cx="-30" cy="-22" rx="90" ry="20" fill="#FFFFFF" opacity=".3"/></g>
+    <g transform="translate(1680 560) rotate(-20)"><ellipse cx="0" cy="18" rx="120" ry="60" fill="url(#vgDiscSide)"/><ellipse cx="0" cy="0" rx="120" ry="60" fill="url(#vgDisc)"/></g>
+    <g transform="translate(1530 180) rotate(62)"><ellipse cx="0" cy="0" rx="190" ry="44" fill="url(#vgGlass)" stroke="#E4DCFF" stroke-opacity=".6" stroke-width="2"/></g>
+  </svg>
+  <div class="vg-meta"><p style="margin:0">Дата · 15.09.2026</p><p style="margin:0">Назва компанії</p></div>
+  <p class="vg-pill">Заявка на грант · Розробка нового продукту</p>
+  <h1 class="vg-h1"><span class="vg-lilac">Новий</span><br>продукт</h1>
+  <p class="vg-small" style="position:absolute;right:128px;bottom:64px;width:900px;text-align:right;color:#F4F0FF"><b>Організатор.</b> Фонд інновацій&nbsp;&nbsp;&nbsp;<b>Заявник.</b> Компанія · директор</p>
+</section></div>
+
+<!-- 2. Зміст -->
+<div class="frame"><section style="display:grid;grid-template-columns:700px 1fr;gap:96px;align-items:center">
+  <svg class="vg-bg" viewBox="0 0 1920 1080" width="1920" height="1080" aria-label="">
+    <defs>
+      <radialGradient id="vgGlow2" cx="18%" cy="75%" r="45%"><stop offset="0" stop-color="#7B3CFF" stop-opacity=".45"/><stop offset="1" stop-color="#7B3CFF" stop-opacity="0"/></radialGradient>
+      <linearGradient id="vgDisc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4DCFF"/><stop offset=".45" stop-color="#9B7BFF"/><stop offset="1" stop-color="#4B1FC9"/></linearGradient>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#vgGlow2)"/>
+    <ellipse cx="330" cy="760" rx="150" ry="60" fill="url(#vgDisc2)" transform="rotate(-30 330 760)"/>
+    <ellipse cx="520" cy="820" rx="110" ry="48" fill="url(#vgDisc2)" opacity=".85" transform="rotate(-10 520 820)"/>
+  </svg>
+  <h2 class="vg-h1" style="font-size:132px;color:#C9B6FF;align-self:start;margin-top:120px">ЗМІСТ</h2>
+  <div style="display:flex;flex-direction:column;gap:28px">
+    <div style="display:flex;gap:32px;align-items:center;border-bottom:2px solid #4A2BA8;padding-bottom:24px"><p class="vg-chapter">Розділ 01</p><p class="vg-h3" style="font-size:36px">Про компанію</p></div>
+    <div style="display:flex;gap:32px;align-items:center;border-bottom:2px solid #4A2BA8;padding-bottom:24px"><p class="vg-chapter">Розділ 02</p><p class="vg-h3" style="font-size:36px">Чому саме ми</p></div>
+    <div style="display:flex;gap:32px;align-items:center;border-bottom:2px solid #4A2BA8;padding-bottom:24px"><p class="vg-chapter">Розділ 03</p><p class="vg-h3" style="font-size:36px">План розробки</p></div>
+    <div style="display:flex;gap:32px;align-items:center"><p class="vg-chapter">Розділ 04</p><p class="vg-h3" style="font-size:36px">Очікувані результати</p></div>
+  </div>
+</section></div>
+
+<!-- 3. Показники -->
+<div class="frame"><section style="display:flex;flex-direction:column;gap:48px">
+  <div class="vg-meta"><p style="margin:0">Назва компанії</p><div class="vg-tabs"><p style="margin:0" class="vg-tab-on">Про нас</p><p style="margin:0">Чому ми</p><p style="margin:0">План</p></div></div>
+  <div style="display:flex;gap:24px;align-items:center"><p class="vg-chapter">Розділ 01</p><h2 class="vg-h2">Компанія з підтвердженим досвідом</h2></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">
+    <div class="vg-card"><p class="vg-small">Патенти</p><p class="vg-stat">32</p><p class="vg-stat-unit">зареєстровано</p></div>
+    <div class="vg-card"><p class="vg-small">Команда</p><p class="vg-stat">15</p><p class="vg-stat-unit">інженерів</p></div>
+    <div class="vg-card"><p class="vg-small">Виручка</p><p class="vg-stat">22</p><p class="vg-stat-unit">млн грн за рік</p></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+    <div class="vg-card"><h3 class="vg-h3">Ключові проєкти</h3><p class="vg-body">Три запуски продукту за останні два роки.</p></div>
+    <div class="vg-card"><h3 class="vg-h3">Партнери</h3><p class="vg-body">Університети та промислові замовники.</p></div>
+  </div>
+</section></div>
+
+<!-- 4. Таблиця на світлому -->
+<div class="frame"><section class="vg-light" style="display:flex;flex-direction:column;gap:48px;background:linear-gradient(180deg,#1C0C52 0%,#1C0C52 30%,#F4F1FF 30%,#F4F1FF 100%)">
+  <div style="display:flex;gap:24px;align-items:center"><p class="vg-chapter">Розділ 02</p><h2 class="vg-h2">Три обмеження наявних рішень</h2></div>
+  <table class="vg-table" style="margin-top:72px">
+    <tr class="vg-table-head"><th style="width:22%">Критерій</th><th>Рішення А</th><th>Рішення Б</th><th>Наш продукт</th></tr>
+    <tr><td>Вартість</td><td>Висока</td><td>Середня</td><td>Низька</td></tr>
+    <tr class="vg-table-band"><td>Швидкість</td><td>2 тижні</td><td>5 днів</td><td>1 день</td></tr>
+    <tr><td>Масштабування</td><td>Ручне</td><td>Часткове</td><td>Автоматичне</td></tr>
+    <tr class="vg-table-band"><td>Підтримка</td><td>Email</td><td>Чат</td><td>24/7 персональна</td></tr>
+  </table>
+</section></div>
+
+</div>
+<script>
+  function fit(){document.querySelectorAll('.frame').forEach(function(f){var s=f.firstElementChild;s.style.transform='scale('+(f.clientWidth/1920)+')';});}
+  fit(); addEventListener('resize',fit);
+</script>
+</body>
+</html>

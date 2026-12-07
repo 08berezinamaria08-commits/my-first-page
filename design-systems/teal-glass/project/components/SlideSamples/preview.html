@@ -1,0 +1,119 @@
+<!-- @dsCard group="Slides" height=620 -->
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Teal Glass — зразки слайдів</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;500;600&family=Inter:wght@400;600&display=swap">
+<style>
+  html,body{margin:0;background:#04090F}
+  .wall{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+  .frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px}
+  .frame>section{position:absolute;left:0;top:0;transform-origin:0 0}
+
+  /* ===== deck.css — Teal Glass ===== */
+  section{width:1920px;height:1080px;box-sizing:border-box;padding:128px;overflow:hidden;
+    background:linear-gradient(160deg,#0B1B26 0%,#050B12 60%);color:#EAF6F7;
+    font-family:'Inter',Arial,sans-serif;font-size:28px;line-height:1.45}
+  .tg-bg{position:absolute;left:0;top:0;width:1920px;height:1080px}
+  .tg-meta{position:absolute;left:128px;top:64px;width:1664px;display:flex;justify-content:space-between;font-size:24px;letter-spacing:.06em;color:#8FA7AE}
+  .tg-thin{margin:0;font-family:'Unbounded',Arial,sans-serif;font-weight:200;font-size:132px;line-height:1.04;letter-spacing:-.01em;color:#19D3DA}
+  .tg-bold{margin:0;font-family:'Unbounded',Arial,sans-serif;font-weight:600;font-size:132px;line-height:1.04;letter-spacing:-.02em;color:#EAF6F7}
+  .tg-h2{margin:0;font-family:'Unbounded',Arial,sans-serif;font-weight:500;font-size:56px;line-height:1.15;color:#19D3DA;text-align:center}
+  .tg-h3{margin:0;font-family:'Unbounded',Arial,sans-serif;font-weight:500;font-size:32px;line-height:1.25;color:#EAF6F7}
+  .tg-sub{margin:0;font-size:28px;color:#8FA7AE;text-align:center}
+  .tg-body{margin:0;font-size:28px;line-height:1.45;color:#B4C7CC}
+  .tg-small{margin:0;font-size:24px;line-height:1.4;color:#8FA7AE}
+  .tg-pill{display:inline-block;align-self:flex-start;margin:0;padding:14px 40px;border-radius:999px;background:#0E3A40;border:2px solid #19D3DA;color:#7FE7EA;font-size:30px}
+  .tg-chip{display:inline-block;align-self:flex-start;margin:0;padding:6px 20px;border-radius:8px;background:#19D3DA;color:#04161A;font-size:24px;font-weight:600}
+  .tg-card{background:linear-gradient(180deg,#132A36 0%,#0C1A24 100%);border:2px solid #1E3A4A;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:16px}
+  .tg-num{margin:0;font-family:'Unbounded',Arial,sans-serif;font-weight:300;font-size:88px;line-height:1;color:#19D3DA}
+</style>
+</head>
+<body>
+<div class="wall">
+
+<!-- 1. Обкладинка -->
+<div class="frame"><section style="display:flex;flex-direction:column;justify-content:center;gap:56px">
+  <svg class="tg-bg" viewBox="0 0 1920 1080" width="1920" height="1080" aria-label="">
+    <defs>
+      <radialGradient id="tgGlow" cx="78%" cy="55%" r="50%"><stop offset="0" stop-color="#19D3DA" stop-opacity=".28"/><stop offset="1" stop-color="#19D3DA" stop-opacity="0"/></radialGradient>
+      <linearGradient id="tgRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9FBFF"/><stop offset=".4" stop-color="#19D3DA"/><stop offset="1" stop-color="#0A4F57"/></linearGradient>
+      <radialGradient id="tgLens" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#7FE7EA" stop-opacity=".55"/><stop offset=".6" stop-color="#0E6E78" stop-opacity=".25"/><stop offset="1" stop-color="#05232A" stop-opacity=".1"/></radialGradient>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#tgGlow)"/>
+    <g transform="translate(1500 560) rotate(-35)">
+      <ellipse cx="-260" cy="0" rx="170" ry="300" fill="url(#tgLens)" stroke="url(#tgRing)" stroke-width="22"/>
+      <ellipse cx="-60" cy="0" rx="170" ry="300" fill="url(#tgLens)" stroke="url(#tgRing)" stroke-width="22"/>
+      <ellipse cx="140" cy="0" rx="170" ry="300" fill="url(#tgLens)" stroke="url(#tgRing)" stroke-width="22"/>
+      <ellipse cx="340" cy="0" rx="170" ry="300" fill="url(#tgLens)" stroke="url(#tgRing)" stroke-width="22"/>
+      <ellipse cx="-300" cy="-150" rx="40" ry="110" fill="#E9FEFF" opacity=".35"/>
+      <ellipse cx="100" cy="-150" rx="40" ry="110" fill="#E9FEFF" opacity=".3"/>
+    </g>
+  </svg>
+  <p class="tg-small" style="position:absolute;left:128px;top:64px;font-weight:600;color:#EAF6F7;letter-spacing:.1em">НАЗВА КОМПАНІЇ</p>
+  <div><h1 class="tg-thin">НОВИЙ<br>ПРОДУКТ</h1><h1 class="tg-bold">ПРОПОЗИЦІЯ.</h1></div>
+  <p class="tg-pill">Програма підтримки інновацій 2027</p>
+  <div style="position:absolute;left:128px;bottom:72px;display:flex;gap:64px">
+    <p class="tg-small"><b style="color:#EAF6F7">Організатор</b>&nbsp;&nbsp;Фонд інновацій</p>
+    <p class="tg-small"><b style="color:#EAF6F7">Заявник</b>&nbsp;&nbsp;Компанія / директор</p>
+    <p class="tg-small"><b style="color:#EAF6F7">Дата</b>&nbsp;&nbsp;15.09.2026</p>
+  </div>
+</section></div>
+
+<!-- 2. Показники -->
+<div class="frame"><section style="display:flex;flex-direction:column;gap:56px;align-items:stretch">
+  <div style="display:flex;flex-direction:column;gap:16px;align-items:center"><h2 class="tg-h2">Компанія з підтвердженим досвідом</h2><p class="tg-sub">Коротко про нас у трьох цифрах</p></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">
+    <div class="tg-card" style="align-items:center"><p class="tg-small">Патенти</p><p class="tg-num">32</p><p class="tg-body">зареєстровано</p></div>
+    <div class="tg-card" style="align-items:center"><p class="tg-small">Команда</p><p class="tg-num">15</p><p class="tg-body">інженерів</p></div>
+    <div class="tg-card" style="align-items:center"><p class="tg-small">Виручка</p><p class="tg-num">22</p><p class="tg-body">млн грн за рік</p></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+    <div class="tg-card"><p class="tg-chip">01</p><h3 class="tg-h3">Ключові проєкти</h3><p class="tg-body">Три запуски продукту за два роки.</p></div>
+    <div class="tg-card"><p class="tg-chip">02</p><h3 class="tg-h3">Партнери</h3><p class="tg-body">Університети та промислові замовники.</p></div>
+  </div>
+</section></div>
+
+<!-- 3. Таймлайн -->
+<div class="frame"><section style="display:flex;flex-direction:column;gap:80px">
+  <h2 class="tg-h2">Історія зростання</h2>
+  <div style="position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding-top:24px">
+    <div style="position:absolute;left:0;top:47px;width:1664px;height:2px;background:linear-gradient(90deg,#19D3DA 0%,#0E6E78 100%)"></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px"><x-shape kind="ellipse" style="width:48px;height:48px;background:#19D3DA;border:8px solid #0E3A40;box-sizing:border-box;display:block;border-radius:50%"></x-shape><p class="tg-h3" style="color:#19D3DA">2022</p><p class="tg-small" style="text-align:center">Заснування</p></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px"><x-shape kind="ellipse" style="width:48px;height:48px;background:#19D3DA;border:8px solid #0E3A40;box-sizing:border-box;display:block;border-radius:50%"></x-shape><p class="tg-h3" style="color:#19D3DA">2023</p><p class="tg-small" style="text-align:center">Перший продукт</p></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px"><x-shape kind="ellipse" style="width:48px;height:48px;background:#19D3DA;border:8px solid #0E3A40;box-sizing:border-box;display:block;border-radius:50%"></x-shape><p class="tg-h3" style="color:#19D3DA">2024</p><p class="tg-small" style="text-align:center">Вихід на ринок ЄС</p></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px"><x-shape kind="ellipse" style="width:48px;height:48px;background:#19D3DA;border:8px solid #0E3A40;box-sizing:border-box;display:block;border-radius:50%"></x-shape><p class="tg-h3" style="color:#19D3DA">2025</p><p class="tg-small" style="text-align:center">Інвестиції</p></div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px"><x-shape kind="ellipse" style="width:48px;height:48px;background:#19D3DA;border:8px solid #0E3A40;box-sizing:border-box;display:block;border-radius:50%"></x-shape><p class="tg-h3" style="color:#19D3DA">2026</p><p class="tg-small" style="text-align:center">Нова лінійка</p></div>
+  </div>
+  <div class="tg-card" style="flex-direction:row;justify-content:space-between;align-items:center"><p class="tg-body">Середнє зростання виручки</p><p class="tg-num" style="font-size:64px">+38% на рік</p></div>
+</section></div>
+
+<!-- 4. Графік -->
+<div class="frame"><section style="display:grid;grid-template-columns:1fr 560px;gap:64px;align-items:center">
+  <div style="display:flex;flex-direction:column;gap:40px">
+    <h2 class="tg-h2" style="text-align:left">Ринок, що зростає</h2>
+    <svg viewBox="0 0 1000 520" width="1000" height="520" aria-label="Стовпчикова діаграма: обсяг ринку 2022–2026, від 120 до 410 млн">
+      <defs><linearGradient id="tgBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FE7EA"/><stop offset="1" stop-color="#0E6E78"/></linearGradient></defs>
+      <line x1="0" y1="500" x2="1000" y2="500" stroke="#1E3A4A" stroke-width="2"/>
+      <rect x="40" y="356" width="120" height="144" rx="10" fill="url(#tgBar)"/>
+      <rect x="240" y="300" width="120" height="200" rx="10" fill="url(#tgBar)"/>
+      <rect x="440" y="230" width="120" height="270" rx="10" fill="url(#tgBar)"/>
+      <rect x="640" y="150" width="120" height="350" rx="10" fill="url(#tgBar)"/>
+      <rect x="840" y="40" width="120" height="460" rx="10" fill="#19D3DA"/>
+    </svg>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:24px">
+    <div class="tg-card" style="flex-direction:row;gap:28px;align-items:center"><p class="tg-chip">01</p><p class="tg-body">Попит на автоматизацію</p></div>
+    <div class="tg-card" style="flex-direction:row;gap:28px;align-items:center"><p class="tg-chip">02</p><p class="tg-body">Нові стандарти якості</p></div>
+    <div class="tg-card" style="flex-direction:row;gap:28px;align-items:center"><p class="tg-chip">03</p><p class="tg-body">Державна підтримка</p></div>
+  </div>
+</section></div>
+
+</div>
+<script>
+  function fit(){document.querySelectorAll('.frame').forEach(function(f){var s=f.firstElementChild;s.style.transform='scale('+(f.clientWidth/1920)+')';});}
+  fit(); addEventListener('resize',fit);
+</script>
+</body>
+</html>

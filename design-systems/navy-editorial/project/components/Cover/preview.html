@@ -1,0 +1,51 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Navy Editorial</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Manrope:wght@400&display=swap">
+<style>
+  html,body{margin:0;height:100%}
+  body{background:var(--navy,#22335C);overflow:hidden;font-family:var(--font-sans,Manrope,Arial,sans-serif)}
+  .cover{position:relative;height:288px;overflow:hidden}
+  .art{position:absolute;top:0;left:480px;width:480px;height:288px;overflow:hidden}
+  .art svg{display:block}
+  .cr{fill:var(--cream,#EDE6D6)} .pl{fill:var(--photo-light,#D7D6D1)} .pm{fill:var(--photo-mid,#8E8E8A)} .pd{fill:var(--photo-dark,#2E2F33)} .nd{fill:var(--navy-deep,#1A2747)}
+  .star{fill:var(--cream,#EDE6D6)}
+  .words{position:absolute;left:40px;bottom:36px;max-width:440px}
+  .name{margin:0;font-family:var(--font-display,Oswald,Impact,sans-serif);font-weight:700;font-size:96px;line-height:.92;text-transform:uppercase;color:var(--cream,#EDE6D6)}
+  .tag{margin:12px 0 0 2px;font-size:14px;line-height:20px;color:var(--cream-soft,#D8D1C0)}
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      cream 208×288 page bleeding top/bottom · photo-mid 136×176 with photo-dark ridge (a b/w photo) · navy-deep 120×96 · photo-light 120×64 — ≈42% of 960×288, square corners (radius-none)
+  arrangement an editorial spread: a cream page with a framed photo, a second photo stack on the navy ground
+  pattern     four-point stars, from the cover's starfield: five cream sparkles on the navy ground
+  scales      gutters 16; corners radius-none; stars 12–24
+-->
+<rect class="cr" x="208" y="0" width="272" height="288"/>
+<rect class="pm" x="240" y="40" width="136" height="184"/>
+<path class="pd" d="M240 160 L280 120 L306 146 L340 104 L376 150 L376 224 L240 224Z"/>
+<rect class="pl" x="392" y="40" width="72" height="88"/>
+<rect class="nd" x="392" y="144" width="72" height="80"/>
+<rect class="pl" x="40" y="168" width="136" height="88"/>
+<path class="pd" d="M40 230 L80 200 L110 222 L150 190 L176 210 L176 256 L40 256Z"/>
+<path class="star" d="M60 40 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z"/>
+<path class="star" d="M150 92 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+<path class="star" d="M110 20 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+<path class="star" d="M30 128 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+<path class="star" d="M176 26 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Navy<br>Editorial</h1>
+<p class="tag">Темно-синій і кремовий, плакатний шрифт, чорно-білі фото.</p>
+</div>
+</div>
+</body>
+</html>
